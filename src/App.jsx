@@ -1,3 +1,4 @@
+import brandLogo from './assets/images/logo.png'
 import heroIllustration from './assets/icons/light/woman-rocket-flying.svg'
 import questionIllustration from './assets/icons/light/man-question-marks.svg'
 import visualIllustration from './assets/icons/light/woman-laptop-chart.svg'
@@ -71,7 +72,7 @@ function App() {
 
       <header className="site-header">
         <a className="brand" href="#home" aria-label="BelajarPas, kembali ke beranda">
-          <span className="brand-mark">bp</span>
+          <span className="brand-mark"><img className="brand-logo" src={brandLogo} alt="" /></span>
           <span>BelajarPas</span>
         </a>
         <nav className="main-nav" aria-label="Navigasi utama">
@@ -186,7 +187,7 @@ function App() {
       </main>
 
       <footer className="site-footer">
-        <a className="brand brand--footer" href="#home"><span className="brand-mark">bp</span><span>BelajarPas</span></a>
+        <a className="brand brand--footer" href="#home"><span className="brand-mark"><img className="brand-logo" src={brandLogo} alt="" /></span><span>BelajarPas</span></a>
         <span>Belajar dengan cara yang terasa pas buatmu.</span>
         <a href="#home" className="back-to-top">Kembali ke atas ↑</a>
       </footer>
